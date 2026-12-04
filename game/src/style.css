@@ -1,0 +1,37 @@
+/* Kestrel's Reach — page chrome only. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060d;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: "Courier New", monospace;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #04060d;
+  cursor: crosshair;
+}
+
+#fallback {
+  color: #8fb0c4;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 0 16px;
+  text-align: center;
+}
